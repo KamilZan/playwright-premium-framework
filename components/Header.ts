@@ -6,7 +6,8 @@ readonly shoppingCartLink: Locator;
 readonly menuButton: Locator;
 constructor(page: Page) {
 this.page = page;
-this.appHeader = page.getByRole('banner');
+// this.appHeader = page.getByRole('banner');
+this.appHeader = page.getByText('Swag Labs');
 this.shoppingCartLink = page.locator('.shopping_cart_link');
 this.menuButton = page.getByRole('button', { name: /open menu/i });
 }

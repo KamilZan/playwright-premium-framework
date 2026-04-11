@@ -1,6 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
 import { getBaseUrl } from './utils/env';
-
 export default defineConfig({
 testDir: './tests',
 timeout: 30_000,
