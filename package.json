@@ -1,1 +1,30 @@
-{"name":"playwright-framework","version":"1.0.0","description":"Portfolio project with TypeScript, accessibility checks, fixtures, mock API and CI.","scripts":{"test":"playwright test","test:smoke":"playwright test --grep @smoke","test:regression":"playwright test --grep @regression","test:a11y":"playwright test --grep @a11y","test:headed":"playwright test --headed","test:ui":"playwright test --ui","report":"playwright show-report"},"devDependencies":{"@axe-core/playwright":"^4.11.1","@playwright/test":"^1.59.1","@types/node":"^24.12.2","typescript":"^5.9.3"},"main":"index.js","dependencies":{"axe-core":"^4.11.2","playwright":"^1.59.1","playwright-core":"^1.59.1","undici-types":"^7.19.2"},"keywords":[],"author":"","license":"ISC"}
+{
+    "name": "playwright-framework",
+    "version": "1.0.0",
+    "description": "Portfolio project with TypeScript, accessibility checks, fixtures, mock API and CI.",
+    "scripts": {
+        "test": "playwright test",
+        "test:smoke": "playwright test --grep @smoke",
+        "test:regression": "playwright test --grep @regression",
+        "test:a11y": "playwright test --grep @a11y",
+        "test:headed": "playwright test --headed",
+        "test:ui": "playwright test --ui",
+        "report": "playwright show-report"
+    },
+    "devDependencies": {
+        "@axe-core/playwright": "^4.11.1",
+        "@playwright/test": "^1.59.1",
+        "@types/node": "^24.12.2",
+        "typescript": "^5.9.3"
+    },
+    "main": "index.js",
+    "dependencies": {
+        "axe-core": "^4.11.2",
+        "playwright": "^1.59.1",
+        "playwright-core": "^1.59.1",
+        "undici-types": "^7.19.2"
+    },
+    "keywords": [],
+    "author": "Kamil Zan",
+    "license": "ISC"
+}
